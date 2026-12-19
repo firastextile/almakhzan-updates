@@ -1,1 +1,1 @@
-{"version":"1.19.17","url":"https://github.com/firastextile/almakhzan-updates/releases/download/v1.19.17/Almakhzan-v1.19.17.apk","size":27879510,"notes":"إصلاح: اللون والقياس والسعر الخاص لكل صورة كانت تُمحى عند الحفظ إن لم يُكتب عدد، وصارت تُحفظ دائماً."}
+{"version":"1.19.18","url":"https://github.com/firastextile/almakhzan-updates/releases/download/v1.19.18/Almakhzan-v1.19.18.apk","size":27879526,"notes":"مشاركة الحالة: اللون والقياس يظهران بجانب الاسم عند اختيار صورة واحدة، حتى لو لم يُكتب عدد."}
